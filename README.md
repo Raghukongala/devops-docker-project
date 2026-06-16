@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🐳 Dockerized Node.js App — DevOps Project
 
 A production-ready Dockerized Node.js app with multi-stage build, health checks,
@@ -124,3 +125,6 @@ After pushing to Docker Hub, you can pull this image in:
 | **EC2** | `docker pull raghukongala/devops-app:latest` |
 | **EKS** | Reference in Kubernetes Deployment manifest |
 | **ECR** | Re-tag and push to private ECR registry |
+=======
+# devops-docker-project
+>>>>>>> e9ce0f4bc5113df91b5bfd192f8853d1e3794563
